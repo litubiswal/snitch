@@ -17,10 +17,12 @@ async function register(res,req){
     if(isUserAlreadyExist){
         return res.status(400).json({
             message:"User already exists",
-            errors:[{
-                message:"User already exists",
-                field:"email",
-            }]
+            errors:[
+                {
+                    field:"email",
+                    message:"User already exists",
+                }
+            ]
         })
-    } 
+    }
 }

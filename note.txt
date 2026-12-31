@@ -2,3 +2,7 @@ npm init -y
 npm i express mongoose dotenv
 npm i -D nodemon
 npm i express-validator
+
+package.json
+        "type": "module",
+        "dev": "nodemon ./src/server.js"
